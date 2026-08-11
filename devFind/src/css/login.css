@@ -1,0 +1,23 @@
+body {
+    margin: 8px;
+
+}
+.btn {
+    background-color: #f99b31;
+    color: white;
+
+}
+
+.custom-link {
+    color: #f99b31
+}
+
+.no-bootstrap * {
+    all: revert;
+    font-family: initial;
+    font-size: initial;
+    font-weight: initial;
+    line-height: normal;
+    color: initial;
+    background-color: initial;
+}
